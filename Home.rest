@@ -1,0 +1,3 @@
+Welcome to the mido wiki!
+
+`Planned-Features-for-1.1`_
