@@ -1,6 +1,3 @@
-Planned Features for Mido 1.1
-==============================
-
 Tentative release date: late August.
 
 
