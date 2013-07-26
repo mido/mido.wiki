@@ -1,0 +1,50 @@
+Planned Features for Mido 1.1
+==============================
+
+Tentative release date: late August.
+
+
+Reading MIDI files
+-------------------
+
+Implemented, but doesn't yet deal with time, key signatures and tempo correctly.
+
+
+Writing MIDI files
+-------------------
+
+Not started. May be bumped to 1.2
+
+
+MIDI over TCP/IP (SocketPort)
+------------------------------
+
+Implemented, but doesn't yet handle end of stream.
+
+Option to use Unix sockets?
+
+
+Modifications to port subclassing API
+--------------------------------------
+
+Not all ports need a parser, but they have been forced to use one because receive() and other methods will look in the parser for available messages.
+
+From now on, all input ports are expected to have a ._messages attribute, which is a deque of messages that have arrived and are ready to be received. It is updated by pending(). By default, the attribute is a shortcut to ._parser._parsed_messages.
+
+This will require any change to existing port implementations, but some can now be implemented a little more cleanly.
+
+
+Do Panic! And Also Reset.
+--------------------------
+
+Output ports will have a panic() method which sends "All Sounds Off" on all channels, and a reset() method which sends "All Notes Off" and "Reset All Controllers" on all channels.
+
+I could be useful to call reset() in the close() method, but I'm not sure if it's a good idea to do this by default.
+
+
+
+Other things
+-------------
+
+Output filter that makes one channel monophonic (retrigger).
+(Experimental filter module.)
