@@ -16,9 +16,7 @@ Not started. May be bumped to 1.2
 MIDI over TCP/IP (SocketPort)
 ------------------------------
 
-Implemented, but doesn't yet handle end of stream.
-
-Option to use Unix sockets?
+Implemented.
 
 
 Modifications to port subclassing API
@@ -39,9 +37,7 @@ Output ports will have a panic() method which sends "All Sounds Off" on all chan
 I could be useful to call reset() in the close() method, but I'm not sure if it's a good idea to do this by default.
 
 
+Experimental Filters (mido.filters)
+------------------------------------
 
-Other things
--------------
-
-Output filter that makes one channel monophonic (retrigger).
-(Experimental filter module.)
+monophonic: output filter which makes one channel monophonic (retrigger)
