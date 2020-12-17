@@ -2,4 +2,4 @@ Welcome to the mido wiki!
 
 Not much here.
 
-[a link](something)
+[test](page)
