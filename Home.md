@@ -1,5 +1,3 @@
-Welcome to the mido wiki!
+Welcome to the Mido wiki!
 
-Not much here.
-
-[test](page)
+[Roadmap](roadmap)
