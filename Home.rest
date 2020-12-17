@@ -2,4 +2,4 @@ Welcome to the mido wiki!
 
 Not much here.
 
-Testing.
+[a link](something)
