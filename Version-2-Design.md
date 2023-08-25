@@ -3,7 +3,7 @@ _WORK IN PROGRESS_
 Please comment in the [dedicated discussion](https://github.com/orgs/mido/discussions/540).
 
 Goals:
-- MIDI 2.0 ready
+- [MIDI 2.0](https://www.midi.org/specifications/midi-2-0-specifications) ready
 
   Not necessarily a full implementation
   At the very least objects & interfaces designed to be compatible with both MIDI versions
@@ -13,7 +13,8 @@ Goals:
   - Names
 - Cleaner API
   - Immutable objects (`Message`…) when received from port(s) or read from file.
-  - Define python `Protocol` interfaces to make creating your own objects a breeze.
+  - [PEP 484](https://peps.python.org/pep-0484/) type hints
+  - [PEP 544](https://peps.python.org/pep-0544/) `Protocol` interfaces to make creating your own objects a breeze.
 - New objects:
   - Direct instanciation
 
