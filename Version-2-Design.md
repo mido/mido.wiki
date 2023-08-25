@@ -5,8 +5,8 @@ Please comment in the [dedicated discussion](https://github.com/orgs/mido/discus
 Goals:
 - [MIDI 2.0](https://www.midi.org/specifications/midi-2-0-specifications) ready
 
-  Not necessarily a full implementation
-  At the very least objects & interfaces designed to be compatible with both MIDI versions
+  Not necessarily a full implementation.
+  At the very least objects & interfaces designed to be compatible with both MIDI versions.
 - Specifications compliant:
   - Structure
   - Concepts
