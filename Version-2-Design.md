@@ -62,7 +62,7 @@ Goals:
     - MIDI 2.0:
       - MIDI Clip File
       - MIDI Container File
-- [Your suggestion here!]
+- [Your suggestion here!](https://github.com/orgs/mido/discussions/540)
 - …
 
 ## Architecture
