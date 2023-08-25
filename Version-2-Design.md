@@ -13,6 +13,7 @@ Goals:
   - Names
 - Cleaner API
   - Immutable objects (`Message`…) when received from port(s) or read from file.
+  - Define python `Protocol` interfaces to make creating your own objects a breeze.
 - New objects:
   - Direct instanciation
 
