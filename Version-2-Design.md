@@ -1,5 +1,7 @@
 _WORK IN PROGRESS_
 
+Please comment in the [dedicated discussion](https://github.com/orgs/mido/discussions/540).
+
 Goals:
 - MIDI 2.0 ready
 
