@@ -1,13 +1,5 @@
 Welcome to the Mido developer's wiki!
 
-## Design
-
-_TODO_
-
-### Architecture
-
-### API
-
 ## [Developer's documentation](https://mido.readthedocs.io/en/latest/)
 
 This version (`latest`) of the documentation is different from the default one (`stable`).
