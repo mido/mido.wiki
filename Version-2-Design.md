@@ -2,6 +2,8 @@ _WORK IN PROGRESS_
 
 Please comment in the [dedicated discussion](https://github.com/orgs/mido/discussions/540).
 
+Feel free to contact me (@rdoursenaud) if you want access to the source [xmind](https://xmind.app/) files showcased below.
+
 Goals:
 - [MIDI 2.0](https://www.midi.org/specifications/midi-2-0-specifications) ready
 
