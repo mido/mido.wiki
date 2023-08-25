@@ -4,6 +4,6 @@ _TODO_
 
 ## API
 
-## Changes
+## Upcoming Changes
 
 See https://github.com/mido/mido/milestone/3
