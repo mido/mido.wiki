@@ -1,14 +1,77 @@
 _WORK IN PROGRESS_
 
+Goals:
+- MIDI 2.0 ready
+
+  Not necessarily a full implementation
+  At the very least objects & interfaces designed to be compatible with both MIDI versions
+- Specifications compliant:
+  - Structure
+  - Concepts
+  - Names
+- Cleaner API
+- New objects:
+  - Direct instanciation
+
+  ```py
+  mido.NoteOn(60)
+  ```
+  instead of
+  ```py
+  mido.Message('note_on', note=60)
+  ```
+  - Convenience objects with human readable status
+
+    ```py
+    # Initialization
+    note = mido.Note("C4")  # <=> note = 60
+    velocity = mido.Velocity("fff")  # <=> velocity = 127
+    # assume port is initialized elsewhere
+    # Send
+    msg1 = mido.NoteOn(note, velocity)
+    port.send(msg1)
+    sleep(1)
+    msg2 = mido.NoteOff(note)
+    port.send(msg2)
+    ```
+- Object oriented interactions:
+
+  _using the same initialization as above_
+  ```py
+  mido.NoteOn(note, velocity).send(port)
+  sleep(1)
+  mido.NoteOff(note).send(port)
+  ```
+- Sensible and customizable defaults
+  - Port(s) configuration (filters like SysEx, active sensing…)
+  - Velocity
+- More decoders
+- Better Standard MIDI file (SMF) support including all extensions (Lyric, Device & Program, Language & Display…)
+- Maybe:
+  - New protocols (MIDI 2.0):
+    - Unified MIDI Packets (UMP)
+    - MIDI Capability Inquiry (MIDI-CI)
+  - New file formats:
+    - Downloadable Sounds (DLS)
+    - eXtended Music Format (XMF)
+    - MIDI 2.0:
+      - MIDI Clip File
+      - MIDI Container File
+- [Your suggestion here!]
+- …
+
 ## Architecture
 
-![MIDO architecture   the MIDI stack](https://github.com/mido/mido/assets/1210367/71318963-bfc1-41aa-a180-a26f92b5d826)
+Version 1.x design study including preliminary work on version 2 under the `future` tag:
+![MIDO architecture & the MIDI stack](https://github.com/mido/mido/assets/1210367/71318963-bfc1-41aa-a180-a26f92b5d826)
 
 ## API
 
-_TODO: 1.x compatibility layer_
-
+Preliminary design for version 2:
 ![MIDI](https://github.com/mido/mido/assets/1210367/167c72a8-6dcf-41d6-8626-caa3375282d0)
+
+_TODO:
+- 1.x compatibility layer_
 
 ## Upcoming Changes
 
