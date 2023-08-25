@@ -77,7 +77,7 @@ _For a better view: Right-click > Open in a new tab_
 ### TODO
 
 - 1.x compatibility layer
-### Preliminary design for version 2
+### Preliminary design
 
 ![MIDI](https://github.com/mido/mido/assets/1210367/167c72a8-6dcf-41d6-8626-caa3375282d0)
 _For a better view: Right-click > Open in a new tab_
