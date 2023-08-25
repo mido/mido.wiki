@@ -2,7 +2,7 @@ _WORK IN PROGRESS_
 
 Please comment in the [dedicated discussion](https://github.com/orgs/mido/discussions/540).
 
-Feel free to contact me (@rdoursenaud) if you want access to the source [xmind](https://xmind.app/) files showcased below.
+Feel free to ping me ([@rdoursenaud](https://github.com/rdoursenaud)) if you want access to the source [xmind](https://xmind.app/) files showcased below.
 
 ## Goals
 
