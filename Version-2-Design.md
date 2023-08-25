@@ -12,6 +12,7 @@ Goals:
   - Concepts
   - Names
 - Cleaner API
+  - Immutable objects (`Message`…) when received from port(s) or read from file.
 - New objects:
   - Direct instanciation
 
