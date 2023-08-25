@@ -62,17 +62,22 @@ Goals:
 
 ## Architecture
 
+### Study
+
 Version 1.x design study including preliminary work on version 2 under the `future` tag:
 ![MIDO architecture & the MIDI stack](https://github.com/mido/mido/assets/1210367/71318963-bfc1-41aa-a180-a26f92b5d826)
+_For a better view: Right-click > Open in a new tab_
 
 ## API
 
-Preliminary design for version 2:
+### TODO
+
+- 1.x compatibility layer
+### Preliminary design for version 2
+
 ![MIDI](https://github.com/mido/mido/assets/1210367/167c72a8-6dcf-41d6-8626-caa3375282d0)
+_For a better view: Right-click > Open in a new tab_
 
-_TODO:
-- 1.x compatibility layer_
-
-## Upcoming Changes
+## Other Upcoming Changes
 
 See https://github.com/mido/mido/milestone/3
