@@ -53,6 +53,12 @@ Goals:
 - More decoders
 - Better Standard MIDI file (SMF) support including all extensions (Lyric, Device & Program, Language & Display…)
 - Maybe:
+  - Native modern ports:
+    - ALSA rawmidi
+    - Microsoft WinRT MIDI 1.0
+    - Apple CoreMidi
+    - TCP/IP (Socket & RTP MIDI)
+    - UART (Serial)
   - New protocols (MIDI 2.0):
     - Unified MIDI Packets (UMP)
     - MIDI Capability Inquiry (MIDI-CI)
