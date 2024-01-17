@@ -10,7 +10,7 @@ Feel free to ping me ([@rdoursenaud](https://github.com/rdoursenaud)) if you wan
 
   Not necessarily a full implementation.
   At the very least objects & interfaces designed to be compatible with both MIDI versions.
-- Specifications compliant:
+- [Specifications](https://midi.org/specifications) compliant:
   - Structure
   - Concepts
   - Names
