@@ -79,7 +79,7 @@ Feel free to ping me ([@rdoursenaud](https://github.com/rdoursenaud)) if you wan
 ### Study
 
 Version 1.x design study including preliminary work on version 2 under the `future` tag:
-![MIDO architecture & the MIDI stack](https://github.com/mido/mido/assets/1210367/71318963-bfc1-41aa-a180-a26f92b5d826)
+[![MIDO architecture & the MIDI stack](https://github.com/mido/mido/assets/1210367/71318963-bfc1-41aa-a180-a26f92b5d826)](https://github.com/mido/mido/assets/1210367/71318963-bfc1-41aa-a180-a26f92b5d826)
 _For a better view: Right-click > Open in a new tab_
 (Updated: 2023-08-25)
 
@@ -90,7 +90,7 @@ _For a better view: Right-click > Open in a new tab_
 - 1.x compatibility layer
 ### Preliminary design
 
-![MIDI](https://github.com/mido/mido/assets/1210367/167c72a8-6dcf-41d6-8626-caa3375282d0)
+[![MIDI](https://github.com/mido/mido/assets/1210367/167c72a8-6dcf-41d6-8626-caa3375282d0)](https://github.com/mido/mido/assets/1210367/167c72a8-6dcf-41d6-8626-caa3375282d0)
 _For a better view: Right-click > Open in a new tab_
 (Updated: 2023-08-25)
 
